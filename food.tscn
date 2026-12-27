@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cl27qvrm2f0j7"]
+
+[ext_resource type="Script" uid="uid://b5daexce5adnq" path="res://food.gd" id="1_8txok"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6wiox"]
+radius = 50.0
+
+[node name="Food" type="Area2D" unique_id=180376269]
+script = ExtResource("1_8txok")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2130750299]
+offset_left = -15.0
+offset_top = -15.0
+offset_right = 15.0
+offset_bottom = 15.0
+color = Color(0, 0.5019608, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=860572722]
+offset_left = -45.0
+offset_top = -40.0
+offset_right = 1.0
+offset_bottom = -17.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1168506228]
+shape = SubResource("CircleShape2D_6wiox")
