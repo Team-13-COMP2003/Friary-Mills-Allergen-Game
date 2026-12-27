@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://co1e847subnsx"]
 
-[ext_resource type="Script" uid="uid://c45g3pf4doc8p" path="res://scenes/Manager.gd" id="1_bdh1m"]
+[ext_resource type="Script" uid="uid://c45g3pf4doc8p" path="res://scripts/Manager.gd" id="1_bdh1m"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cdbsn"]
 radius = 43.104523
