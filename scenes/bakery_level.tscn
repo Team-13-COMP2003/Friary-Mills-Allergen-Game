@@ -1,22 +1,20 @@
 [gd_scene format=3 uid="uid://b433uwcymwduj"]
 
-[ext_resource type="PackedScene" uid="uid://b5kupojk2tp2h" path="res://player.tscn" id="1_jrhwj"]
-[ext_resource type="PackedScene" uid="uid://cl27qvrm2f0j7" path="res://food.tscn" id="2_0ya03"]
+[ext_resource type="PackedScene" uid="uid://b5kupojk2tp2h" path="res://scenes/player.tscn" id="1_jhfkx"]
+[ext_resource type="PackedScene" uid="uid://cl27qvrm2f0j7" path="res://scenes/food.tscn" id="2_ngoid"]
+[ext_resource type="PackedScene" uid="uid://co1e847subnsx" path="res://scenes/manager.tscn" id="3_6vr8e"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cdbsn"]
 size = Vector2(600, 80)
 
 [node name="BakeryLevel" type="Node2D" unique_id=278862190]
 
-[node name="Player" parent="." unique_id=1472344481 instance=ExtResource("1_jrhwj")]
+[node name="Player" parent="." unique_id=1472344481 instance=ExtResource("1_jhfkx")]
 position = Vector2(-6, -114)
 
 [node name="Floor" type="Node2D" parent="." unique_id=1833251929]
 
 [node name="Walls" type="Node2D" parent="." unique_id=1817192188]
-
-[node name="Manager" type="Node2D" parent="." unique_id=559766727]
-position = Vector2(-8, -2)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=31167435]
 
@@ -33,13 +31,16 @@ offset_right = 300.0
 offset_bottom = 40.0
 color = Color(0.5882353, 0.29411766, 0, 1)
 
-[node name="Food" parent="BakeryCounter" unique_id=180376269 instance=ExtResource("2_0ya03")]
+[node name="Food" parent="BakeryCounter" unique_id=180376269 instance=ExtResource("2_ngoid")]
 
-[node name="Food2" parent="BakeryCounter" unique_id=862827644 instance=ExtResource("2_0ya03")]
+[node name="Food2" parent="BakeryCounter" unique_id=862827644 instance=ExtResource("2_ngoid")]
 position = Vector2(242, -3)
 food_name = "Apple"
 has_allergen = false
 
-[node name="Food3" parent="BakeryCounter" unique_id=1453806252 instance=ExtResource("2_0ya03")]
+[node name="Food3" parent="BakeryCounter" unique_id=1453806252 instance=ExtResource("2_ngoid")]
 position = Vector2(-245, -2)
 food_name = "Wallnuts"
+
+[node name="Manager" parent="." unique_id=2101771274 instance=ExtResource("3_6vr8e")]
+position = Vector2(-272, -250)

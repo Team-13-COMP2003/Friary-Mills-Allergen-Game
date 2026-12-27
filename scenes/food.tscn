@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cl27qvrm2f0j7"]
 
-[ext_resource type="Script" uid="uid://b5daexce5adnq" path="res://food.gd" id="1_8txok"]
+[ext_resource type="Script" uid="uid://b5daexce5adnq" path="res://scripts/food.gd" id="1_8txok"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6wiox"]
 radius = 50.0
 
-[node name="Food" type="Area2D" unique_id=180376269]
+[node name="Food" type="Area2D" unique_id=180376269 groups=["food"]]
 script = ExtResource("1_8txok")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2130750299]

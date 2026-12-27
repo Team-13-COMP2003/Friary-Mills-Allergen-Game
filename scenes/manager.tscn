@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://co1e847subnsx"]
+
+[ext_resource type="Script" uid="uid://c45g3pf4doc8p" path="res://scenes/Manager.gd" id="1_bdh1m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cdbsn"]
+radius = 43.104523
+
+[node name="Manager" type="Area2D" unique_id=2101771274]
+script = ExtResource("1_bdh1m")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=254378276]
+offset_left = -25.0
+offset_top = -35.0
+offset_right = 25.0
+offset_bottom = 35.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1842126362]
+position = Vector2(-1, 1)
+shape = SubResource("CircleShape2D_cdbsn")
+
+[node name="Label" type="Label" parent="." unique_id=2080391453]
+offset_left = -26.0
+offset_top = -106.0
+offset_right = 43.0
+offset_bottom = -57.0
+text = "
+"
+metadata/_edit_use_anchors_ = true
