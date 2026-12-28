@@ -13,7 +13,7 @@ size = Vector2(580, 43.5)
 [node name="BakeryLevel" type="Node2D" unique_id=278862190]
 
 [node name="Player" parent="." unique_id=1472344481 instance=ExtResource("1_jhfkx")]
-position = Vector2(-33, -233)
+position = Vector2(576, 259)
 
 [node name="Floor" type="Node2D" parent="." unique_id=1833251929]
 
@@ -22,29 +22,29 @@ position = Vector2(-33, -233)
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=31167435]
 
 [node name="CounterPopUp" parent="CanvasLayer" unique_id=770454892 instance=ExtResource("2_jhfkx")]
-offset_left = -329.0
-offset_top = -313.0
-offset_right = -329.0
-offset_bottom = -313.0
+offset_left = -107.0
+offset_top = 196.0
+offset_right = -107.0
+offset_bottom = 196.0
 
 [node name="BakeryCounter" type="StaticBody2D" parent="." unique_id=805286562]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BakeryCounter" unique_id=2080075167]
-position = Vector2(1, -1)
+position = Vector2(571, 460)
 shape = SubResource("RectangleShape2D_cdbsn")
 
 [node name="ColorRect" type="ColorRect" parent="BakeryCounter" unique_id=1682001606]
-offset_left = -300.0
-offset_top = -40.0
-offset_right = 300.0
-offset_bottom = 40.0
+offset_left = 271.0
+offset_top = 421.0
+offset_right = 871.0
+offset_bottom = 501.0
 color = Color(0.5882353, 0.29411766, 0, 1)
 
 [node name="CounterZone" type="Area2D" parent="BakeryCounter" unique_id=1392322080]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BakeryCounter/CounterZone" unique_id=403752726]
-position = Vector2(6, -68.25)
+position = Vector2(564, 392)
 shape = SubResource("RectangleShape2D_3unon")
 
 [node name="Manager" parent="." unique_id=2101771274 instance=ExtResource("3_6vr8e")]
-position = Vector2(-272, -250)
+position = Vector2(290, 196)

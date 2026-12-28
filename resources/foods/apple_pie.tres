@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FoodData" format=3 uid="uid://crkbgplp1qid1"]
+
+[ext_resource type="Texture2D" uid="uid://c23bj7vukw5jc" path="res://assets/Ghostpixxells_pixelfood/05_apple_pie.png" id="1_t27hl"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_date.gd" id="2_d8bv5"]
+
+[resource]
+script = ExtResource("2_d8bv5")
+food_name = "Apple Pie"
+image = ExtResource("1_t27hl")
+ingredients = "Apple Filling (41%) (Bramley Apples, Water, Apple Purée, Sugar, Acetylated Distarch Adipate, Antioxidant: Ascorbic Acid, Acidity Regulator: Citric Acid; Salt), Wheat Flour (Wheat Flour, Calcium Carbonate, Folic Acid, Iron, Niacin, Thiamin), Palm Oil, Sugar, Water, Rapeseed Oil, Emulsifier: Polyglycerol Esters of Fatty Acids; Flavouring, Colour: Carotenes."
+allergens = Array[String](["Cereals containing gluten"])
+metadata/_custom_type_script = "uid://ch2s1sv5wq4hp"

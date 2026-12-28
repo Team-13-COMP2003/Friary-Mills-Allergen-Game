@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FoodData" format=3 uid="uid://dveippkdfrgxh"]
+
+[ext_resource type="Texture2D" uid="uid://cdxbiyyds4gjs" path="res://assets/Ghostpixxells_pixelfood/42_eggtart.png" id="1_c5xoi"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_date.gd" id="2_d3r2j"]
+
+[resource]
+script = ExtResource("2_d3r2j")
+food_name = "Egg custard tart"
+image = ExtResource("1_c5xoi")
+ingredients = "Whole Cows Milk, Wheat Flour (Wheat Flour, Calcium Carbonate, Folic Acid, Iron, Niacin, Thiamin), Pasteurised Egg (16%), Sugar, Palm Oil, Dried Glucose Syrup, Rapeseed Oil, Palm Stearin, British Whipping Cream (Cows' Milk), Palm Kernel Oil, Nutmeg, Flavouring, Dextrose, Colour: Carotenes; Salt."
+allergens = Array[String](["Cereals containing gluten", "Lactose", "Eggs"])
+metadata/_custom_type_script = "uid://ch2s1sv5wq4hp"

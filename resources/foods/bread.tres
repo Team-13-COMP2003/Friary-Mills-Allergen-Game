@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FoodData" format=3 uid="uid://5ic7o8sewk8w"]
+
+[ext_resource type="Texture2D" uid="uid://5drcjf7dxb7l" path="res://assets/Ghostpixxells_pixelfood/65_loafbread.png" id="1_hdp6e"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_date.gd" id="1_smnmh"]
+
+[resource]
+script = ExtResource("1_smnmh")
+food_name = "Loaf of bread"
+image = ExtResource("1_hdp6e")
+ingredients = "Wheat flour, water, yeast, salt"
+allergens = Array[String](["Cereals containing gluten"])
+metadata/_custom_type_script = "uid://ch2s1sv5wq4hp"

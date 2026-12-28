@@ -11,8 +11,7 @@ func _physics_process(_delta):
         "player_down"
 	)
 
-	if direction != Vector2.ZERO:
-		print("Movement detected: ", direction)
+	
 
 	velocity = direction * speed
 	move_and_slide()
