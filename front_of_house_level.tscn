@@ -12,8 +12,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 367.0
-offset_bottom = 143.0
+offset_right = 900.0
+offset_bottom = 500.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
@@ -42,6 +42,30 @@ visible = false
 layout_mode = 2
 text = "Continue without asking"
 
+[node name="SuggestSpreadsheetButton" type="Button" parent="VBoxContainer" unique_id=1274839734]
+visible = false
+layout_mode = 2
+text = "Suggest allergen spreadsheet"
+
+[node name="SkipSpreadsheetButton" type="Button" parent="VBoxContainer" unique_id=91149856]
+visible = false
+layout_mode = 2
+text = "Continue without suggesting spreadsheet"
+
+[node name="CheckFoodLabelButton" type="Button" parent="VBoxContainer" unique_id=1542044192]
+visible = false
+layout_mode = 2
+text = "Check Ingredients on food label"
+
+[node name="SkipFoodLabelButton" type="Button" parent="VBoxContainer" unique_id=1811529784]
+visible = false
+layout_mode = 2
+text = "Complete order without checking label"
+
 [connection signal="pressed" from="VBoxContainer/ContinueButton" to="." method="_on_continue_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/AskAllergiesButton" to="." method="_on_ask_allergies_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/SkipAllergiesButton" to="." method="_on_skip_allergies_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SuggestSpreadsheetButton" to="." method="_on_suggest_spreadsheet_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SkipSpreadsheetButton" to="." method="_on_skip_spreadsheet_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/CheckFoodLabelButton" to="." method="_on_check_food_label_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/SkipFoodLabelButton" to="." method="_on_skip_food_label_button_pressed"]
