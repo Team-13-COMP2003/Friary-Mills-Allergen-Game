@@ -1,28 +1,53 @@
 [gd_scene format=3 uid="uid://co1e847subnsx"]
 
 [ext_resource type="Script" uid="uid://c45g3pf4doc8p" path="res://scripts/Manager.gd" id="1_bdh1m"]
+[ext_resource type="FontFile" uid="uid://byoqkby58fm4i" path="res://assets/fonts/Kenney Future Narrow.ttf" id="2_u52xp"]
+[ext_resource type="Texture2D" uid="uid://5fllymr72hf2" path="res://assets/ui/Buttons/button_wide_normal.png" id="3_21v6b"]
+[ext_resource type="Texture2D" uid="uid://dlup6aducki7m" path="res://assets/sprites/Bob_idle_anim_16x16.png" id="4_21v6b"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cdbsn"]
 radius = 43.104523
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aetm1"]
+texture = ExtResource("3_21v6b")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3unon"]
+atlas = ExtResource("4_21v6b")
+region = Rect2(335.01825, 8.33366, 17.555542, 24.999676)
+
 [node name="Manager" type="Area2D" unique_id=2101771274]
 script = ExtResource("1_bdh1m")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=254378276]
-offset_left = -25.0
-offset_top = -35.0
-offset_right = 25.0
-offset_bottom = 35.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1842126362]
 position = Vector2(-1, 1)
 shape = SubResource("CircleShape2D_cdbsn")
 
-[node name="Label" type="Label" parent="." unique_id=2080391453]
-offset_left = -26.0
-offset_top = -106.0
-offset_right = 43.0
-offset_bottom = -57.0
-text = "
-"
-metadata/_edit_use_anchors_ = true
+[node name="SpriteName" type="Label" parent="." unique_id=2080391453]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -56.0
+offset_top = -111.0
+offset_right = 57.0
+offset_bottom = -73.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_u52xp")
+theme_override_styles/normal = SubResource("StyleBoxTexture_aetm1")
+text = "Manager"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=1506525326]
+offset_left = -191.0
+offset_top = -73.0
+offset_right = 313.0
+offset_bottom = -50.0
+theme_override_fonts/font = ExtResource("2_u52xp")
+text = "Bring me foods from the counter that contain allergens please"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=43876846]
+position = Vector2(-1, -1.9999981)
+scale = Vector2(3.367647, 2.9166665)
+texture = SubResource("AtlasTexture_3unon")
