@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dn6nqosaqg8wi"]
+
+[ext_resource type="Script" uid="uid://dsktwsv0reruy" path="res://front_of_house_level.gd" id="1_8qe86"]
+
+[node name="FrontOfHouseLevel" type="Control" unique_id=1694105490]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8qe86")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=691862427]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1936306549]
+layout_mode = 2
+text = "Providing Allergen Information - Front of House"
+
+[node name="DialogueLabel" type="Label" parent="VBoxContainer" unique_id=427997937]
+layout_mode = 2
+text = "A customer enters the store and approaches the counter to place an order."
+autowrap_mode = 2
+
+[node name="ContinueButton" type="Button" parent="VBoxContainer" unique_id=1092498260]
+layout_mode = 2
+text = "Continue"
+
+[connection signal="pressed" from="VBoxContainer/ContinueButton" to="." method="_on_continue_button_pressed"]
