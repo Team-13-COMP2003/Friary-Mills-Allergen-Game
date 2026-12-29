@@ -71,6 +71,6 @@ func _on_skip_food_label_button_pressed():
 	check_food_label_button.hide()
 	skip_food_label_button.hide()
 	restart_button.show()
-	
+
 func _on_restart_button_pressed():
 	get_tree().reload_current_scene()

@@ -7,6 +7,31 @@ layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_8qe86")
 
+[node name="Background" type="ColorRect" parent="." unique_id=226637900]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.91012055, 0.9040755, 0.6557916, 1)
+
+[node name="Customer" type="ColorRect" parent="." unique_id=977076080]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 200.0
+offset_right = 300.0
+offset_bottom = 350.0
+color = Color(0, 1, 1, 1)
+
+[node name="Worker" type="ColorRect" parent="." unique_id=961018381]
+layout_mode = 0
+offset_left = 650.0
+offset_top = 200.0
+offset_right = 750.0
+offset_bottom = 350.0
+color = Color(0.36506733, 0.72694045, 0, 1)
+
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=691862427]
 layout_mode = 1
 anchors_preset = 15
