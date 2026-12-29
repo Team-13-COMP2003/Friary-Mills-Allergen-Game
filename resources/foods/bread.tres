@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="FoodData" format=3 uid="uid://5ic7o8sewk8w"]
 
-[ext_resource type="Texture2D" uid="uid://5drcjf7dxb7l" path="res://assets/Ghostpixxells_pixelfood/65_loafbread.png" id="1_hdp6e"]
-[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_date.gd" id="1_smnmh"]
+[ext_resource type="Texture2D" uid="uid://bo037yuaregut" path="res://assets/foods/65_loafbread.png" id="1_hdp6e"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_data.gd" id="1_smnmh"]
 
 [resource]
 script = ExtResource("1_smnmh")

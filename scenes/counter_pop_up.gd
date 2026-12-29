@@ -24,6 +24,7 @@ func _ready() -> void:
 
 func generate_foods() -> void:
 	
+	# debugging prints
 	print("----Generating foods---")
 	print("Total foods:", foods.size())
 	print("Foods node:", %Foods)
@@ -42,6 +43,7 @@ func generate_foods() -> void:
 		#creates new instances of food buttons based on resources
 		var button = TextureButton.new()
 		button.texture_normal = food.image
+		button.texture_hover = food.image
 		button.ignore_texture_size = true
 		button.stretch_mode = (TextureButton.STRETCH_KEEP_ASPECT_CENTERED)
 		button.custom_minimum_size = Vector2(100, 100)

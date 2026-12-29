@@ -3,6 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://b5kupojk2tp2h" path="res://scenes/player.tscn" id="1_jhfkx"]
 [ext_resource type="PackedScene" uid="uid://c4vp7g8kt47tl" path="res://scenes/counter_pop_up.tscn" id="2_jhfkx"]
 [ext_resource type="PackedScene" uid="uid://co1e847subnsx" path="res://scenes/manager.tscn" id="3_6vr8e"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_data.gd" id="3_x08ge"]
+[ext_resource type="Resource" uid="uid://w3jt17l6moao" path="res://resources/foods/banana.tres" id="4_aetm1"]
+[ext_resource type="Resource" uid="uid://5ic7o8sewk8w" path="res://resources/foods/bread.tres" id="5_6m0n4"]
+[ext_resource type="Resource" uid="uid://dveippkdfrgxh" path="res://resources/foods/egg_custard_tart.tres" id="6_yvx44"]
+[ext_resource type="Resource" uid="uid://crkbgplp1qid1" path="res://resources/foods/apple_pie.tres" id="7_aetm1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cdbsn"]
 size = Vector2(600, 80)
@@ -10,22 +15,32 @@ size = Vector2(600, 80)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3unon"]
 size = Vector2(580, 43.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_df47u"]
+size = Vector2(1156.875, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o4jt2"]
+size = Vector2(1151, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_386nf"]
+size = Vector2(30, 590)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7x45b"]
+size = Vector2(22.25, 587)
+
 [node name="BakeryLevel" type="Node2D" unique_id=278862190]
 
 [node name="Player" parent="." unique_id=1472344481 instance=ExtResource("1_jhfkx")]
 position = Vector2(576, 259)
 
-[node name="Floor" type="Node2D" parent="." unique_id=1833251929]
-
-[node name="Walls" type="Node2D" parent="." unique_id=1817192188]
-
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=31167435]
 
 [node name="CounterPopUp" parent="CanvasLayer" unique_id=770454892 instance=ExtResource("2_jhfkx")]
-offset_left = -107.0
-offset_top = 196.0
-offset_right = -107.0
-offset_bottom = 196.0
+visible = false
+offset_left = -406.0
+offset_top = -267.0
+offset_right = -406.0
+offset_bottom = -267.0
+foods = Array[ExtResource("3_x08ge")]([ExtResource("4_aetm1"), ExtResource("5_6m0n4"), ExtResource("6_yvx44"), ExtResource("7_aetm1")])
 
 [node name="BakeryCounter" type="StaticBody2D" parent="." unique_id=805286562]
 
@@ -48,3 +63,29 @@ shape = SubResource("RectangleShape2D_3unon")
 
 [node name="Manager" parent="." unique_id=2101771274 instance=ExtResource("3_6vr8e")]
 position = Vector2(290, 196)
+
+[node name="LevelBoundary" type="Node2D" parent="." unique_id=1394439254]
+
+[node name="TopWall" type="StaticBody2D" parent="LevelBoundary" unique_id=752088490]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelBoundary/TopWall" unique_id=1988677595]
+position = Vector2(577.5625, 5)
+shape = SubResource("RectangleShape2D_df47u")
+
+[node name="BottomWall" type="StaticBody2D" parent="LevelBoundary" unique_id=849101278]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelBoundary/BottomWall" unique_id=1075300067]
+position = Vector2(575.5, 568)
+shape = SubResource("RectangleShape2D_o4jt2")
+
+[node name="LeftWall" type="StaticBody2D" parent="LevelBoundary" unique_id=1561814346]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelBoundary/LeftWall" unique_id=77535083]
+position = Vector2(-11, 285)
+shape = SubResource("RectangleShape2D_386nf")
+
+[node name="RightWall" type="StaticBody2D" parent="LevelBoundary" unique_id=868326458]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LevelBoundary/RightWall" unique_id=1143707727]
+position = Vector2(1149.875, 287.5)
+shape = SubResource("RectangleShape2D_7x45b")

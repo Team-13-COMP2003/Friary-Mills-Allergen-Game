@@ -1,18 +1,39 @@
 [gd_scene format=3 uid="uid://c4vp7g8kt47tl"]
 
 [ext_resource type="Script" uid="uid://841e0jrvk0dp" path="res://scenes/counter_pop_up.gd" id="1_56156"]
-[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_date.gd" id="2_ecr4u"]
+[ext_resource type="Script" uid="uid://ch2s1sv5wq4hp" path="res://scripts/food_data.gd" id="2_ecr4u"]
 [ext_resource type="Resource" uid="uid://crkbgplp1qid1" path="res://resources/foods/apple_pie.tres" id="3_7707g"]
 [ext_resource type="Resource" uid="uid://w3jt17l6moao" path="res://resources/foods/banana.tres" id="4_r28pb"]
 [ext_resource type="Resource" uid="uid://5ic7o8sewk8w" path="res://resources/foods/bread.tres" id="5_68qan"]
 [ext_resource type="Resource" uid="uid://dveippkdfrgxh" path="res://resources/foods/egg_custard_tart.tres" id="6_0apde"]
+[ext_resource type="FontFile" uid="uid://byoqkby58fm4i" path="res://assets/fonts/Kenney Future Narrow.ttf" id="7_7707g"]
+[ext_resource type="Texture2D" uid="uid://0i1cor2pd7a4" path="res://assets/ui/Backgrounds/pattern.png" id="7_r28pb"]
+[ext_resource type="Texture2D" uid="uid://lplu7bf82tr3" path="res://assets/ui/Buttons/button_secondary_small_hover.png" id="9_0apde"]
+[ext_resource type="Texture2D" uid="uid://cbb87itl5o4jb" path="res://assets/ui/Buttons/button_primary_small_hover.png" id="10_t2qyl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r28pb"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_68qan"]
+texture = ExtResource("9_0apde")
+texture_margin_left = 5.0
+texture_margin_right = 5.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_r28pb"]
+load_path = "res://.godot/imported/Lemon_01.png-3457334a18759b957eb8ea7335085d2b.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t2qyl"]
+texture = ExtResource("10_t2qyl")
 
 [node name="CounterPopUp" type="Panel" unique_id=770454892]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_right = -1152.0
-offset_bottom = -648.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -409.0
+offset_top = -248.0
+offset_right = -409.0
+offset_bottom = -248.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
@@ -20,85 +41,111 @@ size_flags_vertical = 3
 script = ExtResource("1_56156")
 foods = Array[ExtResource("2_ecr4u")]([ExtResource("3_7707g"), ExtResource("4_r28pb"), ExtResource("5_68qan"), ExtResource("6_0apde")])
 
-[node name="Background" type="ColorRect" parent="." unique_id=1918922581]
-layout_mode = 0
-color = Color(0.2627451, 0.38039216, 0.45882353, 1)
-
-[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1874523263]
+[node name="CounterBackground" type="TextureRect" parent="." unique_id=608407188]
+custom_minimum_size = Vector2(900, 600)
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -378.0
-offset_top = -258.0
-offset_right = 422.0
-offset_bottom = 242.0
+offset_left = -62.0
+offset_top = -62.0
+offset_right = 838.0
+offset_bottom = 538.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_r28pb")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="CounterBackground" unique_id=1874523263]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=1265321504]
+[node name="PanelContainer" type="PanelContainer" parent="CounterBackground/CenterContainer" unique_id=1265321504]
 custom_minimum_size = Vector2(800, 500)
 layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_r28pb")
 
-[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=676681268]
+[node name="MarginContainer" type="MarginContainer" parent="CounterBackground/CenterContainer/PanelContainer" unique_id=676681268]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=1458100485]
+[node name="VBoxContainer" type="VBoxContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer" unique_id=1458100485]
 layout_mode = 2
 
-[node name="Header" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1711066052]
+[node name="Header" type="HBoxContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1711066052]
 layout_mode = 2
 
-[node name="TitleLabel" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1887801619]
+[node name="TitleLabel" type="Label" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1887801619]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("7_7707g")
 text = "Food Counter
 "
 
-[node name="CloseButton" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1222407214]
+[node name="CloseButton" type="Button" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Header" unique_id=1222407214]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_colors/font_color = Color(0.2627451, 0.38039216, 0.45882353, 1)
+theme_override_fonts/font = ExtResource("7_7707g")
+theme_override_styles/normal = SubResource("StyleBoxTexture_68qan")
 text = "Close"
 
-[node name="Content" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1470962358]
+[node name="Content" type="HBoxContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1470962358]
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content" unique_id=906768013]
-custom_minimum_size = Vector2(400, 350)
+[node name="ScrollContainer" type="ScrollContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content" unique_id=906768013]
+custom_minimum_size = Vector2(250, 250)
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Foods" type="GridContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/ScrollContainer" unique_id=852882253]
+[node name="Foods" type="GridContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/ScrollContainer" unique_id=852882253]
 unique_name_in_owner = true
 layout_mode = 2
 columns = 3
 
-[node name="FoodDetails" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content" unique_id=1547219968]
+[node name="FoodDetails" type="VBoxContainer" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content" unique_id=1547219968]
+custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 
-[node name="FoodImage" type="TextureRect" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=83006046]
+[node name="FoodImage" type="TextureRect" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=83006046]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(150, 150)
+custom_minimum_size = Vector2(50, 100)
 layout_mode = 2
+texture = SubResource("CompressedTexture2D_r28pb")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="FoodName" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1809750707]
+[node name="FoodName" type="Label" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1809750707]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("7_7707g")
+text = "Food name"
 
-[node name="IngredientsTitle" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1713732187]
+[node name="IngredientsTitle" type="Label" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1713732187]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_fonts/font = ExtResource("7_7707g")
 text = "Ingredients:"
 
-[node name="FoodIngredients" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=290685386]
+[node name="FoodIngredients" type="Label" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=290685386]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 250)
 layout_mode = 2
-text = "Food ingredients"
+size_flags_vertical = 0
+theme_override_fonts/font = ExtResource("7_7707g")
+text = "Food ingredients, bread n stuff
+"
+autowrap_mode = 3
+autowrap_trim_flags = 0
 text_overrun_behavior = 1
 
-[node name="CollectButton" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1802039204]
+[node name="CollectButton" type="Button" parent="CounterBackground/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Content/FoodDetails" unique_id=1802039204]
 unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 30)
 layout_mode = 2
-text = "Collect button"
+theme_override_fonts/font = ExtResource("7_7707g")
+theme_override_styles/normal = SubResource("StyleBoxTexture_t2qyl")
+text = "Collect"
