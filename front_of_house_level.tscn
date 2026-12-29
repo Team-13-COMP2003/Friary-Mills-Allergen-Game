@@ -62,6 +62,11 @@ visible = false
 layout_mode = 2
 text = "Complete order without checking label"
 
+[node name="RestartButton" type="Button" parent="VBoxContainer" unique_id=1326599970]
+visible = false
+layout_mode = 2
+text = "Restart Level"
+
 [connection signal="pressed" from="VBoxContainer/ContinueButton" to="." method="_on_continue_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/AskAllergiesButton" to="." method="_on_ask_allergies_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/SkipAllergiesButton" to="." method="_on_skip_allergies_button_pressed"]
@@ -69,3 +74,4 @@ text = "Complete order without checking label"
 [connection signal="pressed" from="VBoxContainer/SkipSpreadsheetButton" to="." method="_on_skip_spreadsheet_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CheckFoodLabelButton" to="." method="_on_check_food_label_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/SkipFoodLabelButton" to="." method="_on_skip_food_label_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/RestartButton" to="." method="_on_restart_button_pressed"]
